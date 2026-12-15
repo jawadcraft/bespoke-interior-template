@@ -4,7 +4,7 @@
 Copyright © 2026 Jawad Iftikhar. All rights reserved.
 
 - Author: [Jawad Iftikhar](https://www.jawadiftikhar.com)
-- Repository: [github.com/jawadiftikhar-dev/bespoke-interior](https://github.com/jawadiftikhar-dev/bespoke-interior-template)
+- Repository: [github.com/jawadcraft/bespoke-interior-template](https://github.com/jawadcraft/bespoke-interior-template)
 - Live site: [bespoke-interior.jawadiftikhar.com](https://bespoke-interior.jawadiftikhar.com/)
 
 ---

@@ -2,7 +2,7 @@
 
 **A free luxury interior-design website template** built with plain HTML, CSS, and vanilla JavaScript. Twenty-three responsive pages, self-hosted open-source fonts and images, SEO-ready markup, and zero dependencies or build steps.
 
-[**Live demo**](https://bespoke-interior.jawadiftikhar.com/) · [**Download / clone on GitHub**](https://github.com/jawadiftikhar-dev/bespoke-interior-template)
+[**Live demo**](https://bespoke-interior.jawadiftikhar.com/) · [**Download / clone on GitHub**](https://github.com/jawadcraft/bespoke-interior-template)
 
 ![Bespoke Interior template preview](assets/images/salon-travertine.webp)
 
@@ -19,7 +19,7 @@
 ## Download & run
 
 ```bash
-git clone https://github.com/jawadiftikhar-dev/bespoke-interior-template.git
+git clone https://github.com/jawadcraft/bespoke-interior-template.git
 cd bespoke-interior
 python -m http.server 8080
 ```
