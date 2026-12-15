@@ -1,0 +1,13 @@
+
+
+# --- standard ignores ---
+node_modules/
+dist/
+out/
+.next/
+.env
+*.log
+.playwright-mcp/
+.git__nested_bak/
+*.tsbuildinfo
+.DS_Store

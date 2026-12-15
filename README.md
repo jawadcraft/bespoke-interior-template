@@ -1,5 +1,8 @@
 # Bespoke Interior
 
+[![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/bespoke-interior-template/archive/refs/heads/main.zip)
+Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/bespoke-interior-template).
+
 **A free luxury interior-design website template** built with plain HTML, CSS, and vanilla JavaScript. Twenty-three responsive pages, self-hosted open-source fonts and images, SEO-ready markup, and zero dependencies or build steps.
 
 [**Live demo**](https://bespoke-interior.jawadiftikhar.com/) · [**Download / clone on GitHub**](https://github.com/jawadcraft/bespoke-interior-template)
