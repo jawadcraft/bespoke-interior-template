@@ -2,7 +2,7 @@
 
 **A free luxury interior-design website template** built with plain HTML, CSS, and vanilla JavaScript. Twenty-three responsive pages, self-hosted open-source fonts and images, SEO-ready markup, and zero dependencies or build steps.
 
-[**Live demo**](https://jawadiftikhar-dev.github.io/bespoke-interior/) · [**Download / clone on GitHub**](https://github.com/jawadiftikhar-dev/bespoke-interior)
+[**Live demo**](https://bespoke-interior.jawadiftikhar.com/) · [**Download / clone on GitHub**](https://github.com/jawadiftikhar-dev/bespoke-interior-template)
 
 ![Bespoke Interior template preview](assets/images/salon-travertine.webp)
 
@@ -19,7 +19,7 @@
 ## Download & run
 
 ```bash
-git clone https://github.com/jawadiftikhar-dev/bespoke-interior.git
+git clone https://github.com/jawadiftikhar-dev/bespoke-interior-template.git
 cd bespoke-interior
 python -m http.server 8080
 ```
@@ -33,7 +33,7 @@ Open <http://localhost:8080>. Any static server works; no installation step.
 - **Fonts**: swap the `@font-face` blocks and the `--font-serif` / `--font-sans` tokens.
 - **Images**: replace files in `assets/images/` (keep the names, or update the paths). The brand mark lives in `assets/brand/` with PNG icons in `assets/icons/`.
 - **Forms**: `scripts/forms.js` is a front-end demo. Point `data-redirect` or the submit handler at your form service.
-- **Domain**: canonical URLs, Open Graph URLs, JSON-LD, and `sitemap.xml` currently use `https://jawadiftikhar-dev.github.io/bespoke-interior`. Replace it with your own before launch.
+- **Domain**: canonical URLs, Open Graph URLs, JSON-LD, and `sitemap.xml` currently use `https://bespoke-interior.jawadiftikhar.com`. Replace it with your own before launch.
 - **Social links** are placeholders (`href="#"`).
 
 ## Structure

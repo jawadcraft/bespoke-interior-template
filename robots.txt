@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jawadiftikhar-dev.github.io/bespoke-interior/sitemap.xml
+Sitemap: https://bespoke-interior.jawadiftikhar.com/sitemap.xml
